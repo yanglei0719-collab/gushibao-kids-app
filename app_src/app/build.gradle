@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application' version '8.5.2'
+}
+
+android {
+    namespace 'com.gushibao.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.gushibao.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 16
+        versionName "3.5"
+    }
+
+    // 签名：用 debug 签名，便于直接安装测试
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // 不压缩 assets 里的 html（21MB 单文件，需按原样读取）
+    androidResources {
+        noCompress 'html'
+    }
+}
+
+dependencies {
+}
