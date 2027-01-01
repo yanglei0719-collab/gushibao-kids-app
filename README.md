@@ -30,3 +30,7 @@
 ## 数据与素材说明
 
 古诗与成语故事文本取自公有领域传统文化内容；拼音由 pypinyin 生成；语音由 edge-tts 合成；界面与插画为本项目的 HTML/SVG 实现。仅供家庭与个人学习使用。
+## 构建补充说明
+
+- 为避免仓库重复存放 24 MB 内嵌语音资源，`app_src/app/src/main/assets/gushibao.html` 未单独提交；打包前请将根目录 `gushibao.html` 复制到该路径。
+- `app_src/build_apk.bat` 中的 `JAVA_HOME`、`ANDROID_HOME`、`GRADLE` 为本机历史路径，迁移到其他电脑时请按实际 JDK / Android SDK / Gradle 位置修改。
